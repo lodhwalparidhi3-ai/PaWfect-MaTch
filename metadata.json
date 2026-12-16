@@ -1,0 +1,6 @@
+{
+  "name": "Pawfect Match – India",
+  "description": "India's trusted dog social networking platform for safe playdates, nearby canine friendships, and pet parent connections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
